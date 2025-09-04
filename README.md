@@ -1,2 +1,2 @@
-# software-engineering
-# software-engineering
+# Программная инженерия 
+Репозиторий Королёва Марка КС-24
